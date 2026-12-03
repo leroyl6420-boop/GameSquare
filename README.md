@@ -12,3 +12,28 @@ To assemble the GameSquare, you'll need:
 | Slide Switch          | 1        | $0.10 | amazon.com/Position-Breadboard-Electronic-Miniature-SlideSwitch/dp/B09R43HCY3           |
 | Passive Buzzer        | 1        | $0.30 | https://www.amazon.com/Passive-Resistance-Electronic-Magnetic-Continuous/dp/B0F1KFHSNK  |
 | KY023 Joystick        | 1        | $2.00 | https://www.amazon.com/Teyleten-Robot-Dual-axis-Controller-Raspberry/dp/B0CPFDKWZF      |
+
+When wiring the parts together:
+
+| Waveshare RP2040 Zero Pin | Part           | Part Pin |
+| ------------------------- | -------------- | -------- |
+| 0                         | KY023          | SW       |
+| 1                         |                |          |
+| 2                         |                |          |
+| 3                         |                |          |
+| 4                         |                |          |
+| 5                         | Passive Buzzer | VCC      |
+| 6                         |                |          |
+| 7                         |                |          |
+| 8                         | 128X64 OLED    | SDA      |
+| 9                         | 128X64 OLED    | SCL      |
+| 10                        |                |          |
+| 11                        |                |          |
+| 12                        |                |          |
+| 13                        |                |          |
+| 14                        | Mute Switch    | VCC      |
+| 15                        |                |          |
+| 26                        |                |          |
+| 27                        | KY023          | VRX      |
+| 28                        | KY023          | VRY      |
+| 29                        |                |          |
