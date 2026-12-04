@@ -3,6 +3,8 @@ A portable gaming device!
 
 ![The GameSquare!](Assets/IMG_0616.JPG)
 
+The OLED displays the games (duh), you input via the KY023, the passive buzzer gives you sound effects, and the switch acts as a mute switch. Unfortunately, the SD card does not work at the moment, but I will get it working in a future revision. 
+
 # ASSEMBLY
 
 To assemble the GameSquare, you'll need:
@@ -39,3 +41,7 @@ When wiring the parts together:
 | 27                        | KY023          | VRX      |
 | 28                        | KY023          | VRY      |
 | 29                        |                |          |
+
+Use the picture below for refrence.
+
+![Wiring of the GameSquare](
