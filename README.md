@@ -1,6 +1,8 @@
 # GameSquare
 A portable gaming device!
 
+![The GameSquare!](Assets/IMG_0616.JPG)
+
 # ASSEMBLY
 
 To assemble the GameSquare, you'll need:
