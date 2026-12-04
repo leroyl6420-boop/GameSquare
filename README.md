@@ -44,4 +44,20 @@ When wiring the parts together:
 
 Use the picture below for refrence.
 
-![Wiring of the GameSquare](
+![Wiring of the GameSquare](Assets/IMG_0617.JPG)
+
+The full assembly should look like: 
+
+![GameSquare Assembly](Assets/hi.png)
+
+Download main.cpp and the SSD1306 drivers from the code folder, make a project with VS code's Pico extension, move the files into your project's folder, compile, and upload to the RP2040! Enjoy using your GameSquare!
+
+# USE
+
+Use the KY023 to control the games!
+
+# AI USE
+
+AI was used to debug.
+
+
